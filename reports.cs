@@ -98,6 +98,38 @@ public static class Reports
 
         Console.WriteLine("---------------------------------------------");
 
+        //2. Daily meal comparison
+        //For user "12", find the meal type with the highest total calories between 2022-10-01 and 2022-10-15. Group by type and print the result in one line.
+
+
+        //3. Best protein source in a date window
+        //Create a report for user "3" between 2022-12-01 and 2022-12-20 that:
+        //groups meals by type
+        //sums protein
+        //prints the meal type with the highest protein value
+
+        //4. Count and compare
+        //For user "18", between 2022-09-20 and 2022-09-30: 
+        //group by type
+        //count how many meals each type has
+        //print the meal type with the most entries
+        //also print the total carbs for each type
+
+        //5. Multi-user comparison
+        //Write a method that accepts a userId and a date range, then:
+
+        //filters all meals for that user
+        //groups by type
+        //calculates total fat, carbs, and protein
+        //prints the top meal type for each nutrient
+
+        //6. Advanced version
+        //For each user in the dataset, between 2022-12-04 and 2022-12-10:
+
+        //compute total protein, carbs, and fat per type
+        //identify the meal type with highest protein
+        //determine which user has the highest combined nutrient total
+
 
     }
 
