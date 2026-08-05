@@ -18,6 +18,10 @@ Reports.NutrientData(meals_Data, "10");
 
 Reports.highestnutrient(meals_Data);
 
+await ApiCall.GetApiData("https://6a720eb4f687776c13f0f6d5.mockapi.io/users");
+
+await ApiCall.PostUser("https://6a720eb4f687776c13f0f6d5.mockapi.io/users");
+
 
 
 
